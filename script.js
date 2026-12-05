@@ -30,7 +30,7 @@ function showSkeletons () {
 async function fetchMovies(searchTerm) {
     showSkeletons();
 
-    const res = await fetch(`http://www.omdbapi.com/?apikey=${API__KEY}&s=${searchTerm}`);
+    const res = await fetch(`https://www.omdbapi.com/?apikey=${API__KEY}&s=${searchTerm}`);
     const data = await res.json();
     
     if (data.Response === 'True') {
